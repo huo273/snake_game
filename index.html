@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <p class="eyebrow">Classic Arcade</p>
+      <h1>Snake Game</h1>
+      <p class="intro">
+        用方向键或 WASD 控制小蛇，吃到食物后会变长并加分，撞墙或撞到自己则游戏结束。
+      </p>
+
+      <div class="stats">
+        <div class="stat-card">
+          <span class="label">当前分数</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="label">最高分</span>
+          <strong id="best-score">0</strong>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="start-btn" type="button">开始游戏</button>
+        <button id="pause-btn" type="button">暂停</button>
+        <button id="restart-btn" type="button">重新开始</button>
+      </div>
+
+      <ul class="tips">
+        <li>移动：方向键 / WASD</li>
+        <li>暂停：空格键</li>
+        <li>目标：尽可能吃更多食物</li>
+      </ul>
+
+      <p id="status" class="status">点击“开始游戏”开始。</p>
+    </section>
+
+    <section class="board-wrap">
+      <canvas id="game-board" width="420" height="420" aria-label="贪吃蛇游戏画布"></canvas>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
